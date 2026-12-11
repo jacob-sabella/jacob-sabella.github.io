@@ -49,6 +49,26 @@
     Keyboard-driven Gradle task browser and runner. Multi-project cache, saved configs, task history,
     vim-style output navigation. On [PyPI](https://pypi.org/project/lazygradle/).
 
+- title: dawlings
+  url: /projects/dawlings/
+  tag: Godot 4.7 · 3D music studio game
+  featured: false
+  short: A music studio you walk around in, with a built-in engine or Reaper behind it.
+  summary: >-
+    A music studio you walk around in, where the desk, rack plugins, cables and tape machine are
+    physical objects. Built-in engine or a live Reaper project, a modular synth room, a singer,
+    multiplayer and PC VR. Early and in development.
+
+- title: dawkit
+  url: /projects/dawkit/
+  tag: Godot 4.7 addon · GDScript + C++ GDExtension
+  featured: false
+  short: A DAW engine that runs inside Godot.
+  summary: >-
+    A DAW engine that runs inside Godot. Project model, mixer and transport on AudioServer,
+    DAWproject files, a native core that hosts CLAP, VST3 and LV2 plugins, and an optional 2D UI.
+    Built for dawlings.
+
 - title: Gridwatch
   url: /projects/gridwatch/
   tag: Go · self-hosted service
